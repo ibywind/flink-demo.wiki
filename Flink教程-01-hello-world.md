@@ -221,7 +221,7 @@ object Demo {
 这样 我就是会很高兴的！
 最后大家可以关注我的微信公众号！
 有很多优质图文教程 和 视频 都在等着你哦
-[!](http://blogimg.bywind.cn/file/2018/11/0b0b84a5e2ef494782e9ef96b33e39e3_mp.jpg)
+![](http://blogimg.bywind.cn/file/2018/11/0b0b84a5e2ef494782e9ef96b33e39e3_mp.jpg)
 
 
 
