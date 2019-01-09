@@ -118,18 +118,18 @@ INFO ... - Registering TaskManager ... under ... at the SlotManager.
 我们可以清楚的知道 当前 Flink 在跑的一些任务
 整个集群的 硬件指标 网络指标 等等
 
-![imagepng](http://blogimg.bywind.cn//file/2019/01/2397f41e889c42a6866a2ad87ae0cf8d_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/2397f41e889c42a6866a2ad87ae0cf8d_image.png) 
 
 左侧的 菜单栏 见名知意。
 我们主要讲解下 `Task Manager` 和 `Job Manager`
 这里是一个 架构图
 Flink在调度 和 执行 作业的时候 大概是这样的一个流程。
 
-![imagepng](http://blogimg.bywind.cn//file/2019/01/330f687a67004d24bda8ddbad95e9180_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/330f687a67004d24bda8ddbad95e9180_image.png) 
 
 Flink集群启动时，会启动一个JobManager进程、至少一个TaskManager进程。在Local模式下，会在同一个JVM内部启动一个JobManager进程和TaskManager进程。当Flink程序提交后，会创建一个Client来进行预处理，并转换为一个并行数据流，这是对应着一个Flink Job，从而可以被JobManager和TaskManager执行。在实现上，Flink基于Actor实现了JobManager和TaskManager，所以JobManager与TaskManager之间的信息交换，都是通过事件的方式来进行处理。
 
-![imagepng](http://blogimg.bywind.cn//file/2019/01/bb6cd0eb0609486aa54a6a45cc7a6e31_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/bb6cd0eb0609486aa54a6a45cc7a6e31_image.png) 
 
 akka 是一个 scala 实现的 类似 dubbo这样的 RPC框架，事件驱动的。
 最近这个事件驱动设计 很多框架都采用了，比如说 springboot 里面的 webflux 
@@ -143,17 +143,17 @@ akka 是一个 scala 实现的 类似 dubbo这样的 RPC框架，事件驱动的
 如果你的 服务器没有 nc
 你可以使用 yum install nc 来安装他。这里不讲了
 安装完nc以后我们 我们启动它。
-![imagepng](http://blogimg.bywind.cn//file/2019/01/a60b4385082345fc8aadabb437bc404b_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/a60b4385082345fc8aadabb437bc404b_image.png) 
 
 然后 我们去到 flink的 bin 目录 运行我们的 一个例子程序
-![imagepng](http://blogimg.bywind.cn//file/2019/01/19941c51b81140f791534a7da580bde7_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/19941c51b81140f791534a7da580bde7_image.png) 
 这个 程序 只要你不手动 关闭它，他会一直 这样运行下去。（处理无界的数据）
 
 然后 我们来到控制台页面
 可以看到我们的 计算结果！
-![imagepng](http://blogimg.bywind.cn//file/2019/01/b08a28a8845b45e09449bae80e61845c_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/b08a28a8845b45e09449bae80e61845c_image.png) 
 当然你也可以去到 日志文件中 查看
-![imagepng](http://blogimg.bywind.cn//file/2019/01/7b45bfae279e499f808be39b2db94903_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/7b45bfae279e499f808be39b2db94903_image.png) 
 
 这个例子很简单，也是 官方的一个hello world
 还有很多其他的 例子程序，大家可以 运行下 看下效果
@@ -203,7 +203,7 @@ object Demo {
 }
 
 ```
-![imagepng](http://blogimg.bywind.cn//file/2019/01/d7655e7592474f5ba49a05f076a748e1_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/d7655e7592474f5ba49a05f076a748e1_image.png) 
 
 我们启动我们的 scala程序
 然后  我们在 服务器 任意 手动输入一些 文字 
@@ -221,7 +221,7 @@ object Demo {
 这样 我就是会很高兴的！
 最后大家可以关注我的微信公众号！
 有很多优质图文教程 和 视频 都在等着你哦
-[!](http://blogimg.bywind.cn//file/2018/11/0b0b84a5e2ef494782e9ef96b33e39e3_mp.jpg)
+[!](http://blogimg.bywind.cn/file/2018/11/0b0b84a5e2ef494782e9ef96b33e39e3_mp.jpg)
 
 
 
