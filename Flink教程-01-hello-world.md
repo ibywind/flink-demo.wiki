@@ -76,7 +76,7 @@ Linux 我是基于vmware ，系统版本 centos 6.5 minimal
 首先需要确保你已经 安装了 JDK8
 然后你就需要到 FLINK官网 去下载一个 你需要测试的版本
 
-![imagepng](http://blogimg.bywind.cn//file/2019/01/5c9a632771c447859dc751f8a2f4f20e_image.png) 
+![](http://blogimg.bywind.cn//file/2019/01/5c9a632771c447859dc751f8a2f4f20e_image.png) 
 
 我这里选择的是 `Flink 1.6.3 with Hadoop® 2.6`
 因为我目前的 Hadoop 版本是 2.6 。并且我本地需要测试 Yarn 的运行模式。大家可以根据自己的实际情况来！
@@ -84,11 +84,11 @@ Linux 我是基于vmware ，系统版本 centos 6.5 minimal
 安装 flink 很简单的，什么都不用配置的。也不用搞一些额外的依赖
 下载完了之后 我们解压他
 然后进入 看下他的目录结构
-![imagepng](http://blogimg.bywind.cn//file/2019/01/83e07a84374948ddb2041e6820a9f5a7_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/83e07a84374948ddb2041e6820a9f5a7_image.png) 
 
 直接 进去 运行 启动shell就好了
 
-![imagepng](http://blogimg.bywind.cn//file/2019/01/8f7b44c582de440d82075ab0e9de2f31_image.png) 
+![](http://blogimg.bywind.cn/file/2019/01/8f7b44c582de440d82075ab0e9de2f31_image.png) 
 
 
 Flink 启动之后 你可以JPS查看下他的JVM进程
